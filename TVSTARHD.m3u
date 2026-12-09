@@ -1,0 +1,157 @@
+#EXTM3U
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES",AMERICA INTERNACIONAL HD
+#EXTVLCOPT:network-caching=1000
+https://api-ott.americatv.com.pe/loggingmediaurlpassthrough/a.m3u8?ads.gdpr=0&ap=1&app_name=Whale+TV%2B&app_store=Browser&brand_name=&cb=&content_categories=IAB19-29%2CIAB12&content_custom_1_param=OTTera&content_custom_2_param=F%2CM&content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59&content_episode=&content_genre=News&content_id=&content_livestream=1&content_producer_name=OTTera_AmericaTV_AmericaTelevision&content_season=&content_series=&content_title=&coppa=0&device_make=&device_model=&did=&dnt=&dur=&gdpr=1&gdpr_consent=&h=&ic=IAB1&id=10&ip=&language=&lmt=&max_dur=30&min_dur=5&mute=0&partner=whaletv&placement=1&rating=12%2B&skip=0&tag_id=139913&tv_language=&tv_model=&tv_vendor=&ua=&url=&us_privacy=1YNN&version=12&w=&wtv_channel_id=0470
+
+#EXTINF:-1, GROUP-TITLE="NACIONALES Y LOCALES", AMERICA TV HD
+#EXTVLCOPT:network-caching=1000
+http://190.93.224.42/AMERICA-TV/index.m3u8
+
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES", ATV HD
+#EXTVLCOPT:network-caching=1000
+http://190.93.224.42/ATV/index.m3u8
+
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES", ATV +HD
+#EXTVLCOPT:network-caching=1000
+https://d27a0xf932nfwb.cloudfront.net/0_3/index.m3u8
+
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES", ATV SUR HD
+#EXTVLCOPT:network-caching=1000
+http://190.93.224.42/ATV-SUR/index.m3u8
+
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES" ,PANAMERICANA HD
+#EXTVLCOPT:network-caching=1000
+http://45.171.108.253:8888/PANAMERICANA/index.m3u8
+
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES" ,PRIMAVERA 15 HD
+#EXTVLCOPT:network-caching=1000
+https://mc.servidor.stream:19360/8244/8244.m3u8
+
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES" ,LATINA HD
+#EXTVLCOPT:network-caching=1000
+http://190.93.224.42/LATINA/index.m3u8
+
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES" ,LATINA HD
+#EXTVLCOPT:network-caching=1000
+https://redirector.rudo.video/hls-video/plus226/latina2/latina2.smil/playlist.m3u8
+
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES" ,LATINA NOTICAS HD
+#EXTVLCOPT:network-caching=1000
+https://dai.google.com/linear/hls/event/oYQGDqEGTmGdHE_fz9oLlg/master.m3u8
+
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES" ,LATINA POTCAST HD
+#EXTVLCOPT:network-caching=1000
+https://redirector.rudo.video/hls-video/plus226/latina4/latina4.smil/playlist.m3u8
+
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES" ,LA TELE HD
+#EXTVLCOPT:network-caching=1000
+http://190.93.224.42/LA-TELE/index.m3u8
+
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES", CANAL IPE TV HD
+#EXTVLCOPT:network-caching=1000
+http://187.102.210.46/IPE/index.m3u8
+
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES", GLOVAL TV HD
+#EXTVLCOPT:network-caching=1000
+http://190.93.224.42/GLOBAL/index.m3u8
+
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES" ,WILLAX HD
+#EXTVLCOPT:network-caching=1000
+http://190.93.224.42/WILLAX/index.m3u8
+
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES", TELESUR MOQUEGUA HD
+#EXTVLCOPT:network-caching=1000
+#EXTVLCOPT:http-referrer=https://www.telesur.com.pe/
+#EXTVLCOPT:http-origin=https://www.telesur.com.pe/
+https://telesurnew.b-cdn.net/hls/moquegua.m3u8
+
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES",TELESUR ILO HD
+#EXTVLCOPT:network-caching=1000
+#EXTVLCOPT:http-referrer=https://www.telesur.com.pe/
+#EXTVLCOPT:http-origin=https://www.telesur.com.pe/
+https://telesurnew.b-cdn.net/hls/ilo.m3u8
+
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES",,TELESUR MOLLENDO HD
+#EXTVLCOPT:network-caching=1000
+#EXTVLCOPT:http-referrer=https://www.telesur.com.pe/
+#EXTVLCOPT:http-origin=https://www.telesur.com.pe/
+https://telesurnew.b-cdn.net/hls/mollendo.m3u8
+
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES",,TELESUR CAMANA HD
+#EXTVLCOPT:network-caching=1000
+#EXTVLCOPT:http-referrer=https://www.telesur.com.pe/
+#EXTVLCOPT:http-origin=https://www.telesur.com.pe/
+https://telesurnew.b-cdn.net/hls/camana.m3u8
+
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES",TELESUR TACNA HD
+#EXTVLCOPT:network-caching=1000
+#EXTVLCOPT:http-referrer=https://www.telesur.com.pe/
+#EXTVLCOPT:http-origin=https://www.telesur.com.pe/
+https://telesurnew.b-cdn.net/hls/tacna.m3u8
+
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES",EXPRESIÓN TV HD
+#EXTVLCOPT:network-caching=1000
+#EXTVLCOPT:http-referrer=https://www.telesur.com.pe/
+#EXTVLCOPT:http-origin=https://www.telesur.com.pe/
+https://telesurnew.b-cdn.net/hls/radioilo.m3u8
+
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES",EXITOSA TV HD
+#EXTVLCOPT:network-caching=1000
+http://190.93.224.42/EXITOSA/index.m3u8
+
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES",NOTIVA TV HD
+#EXTVLCOPT:network-caching=1000
+https://oneplay.iptvperu.tv:1936/static/nativa1.stream/chunks.m3u8
+
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES",SOL TV HD
+#EXTVLCOPT:network-caching=1000
+https://es5-p2-netcdn.bitel.com.pe/netcdn-live-5/bitel/soltvSRT-TRA/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=11344307&timestamp=1796703762&wmt=0&token=eb56d78e05300e7c602bbac1b95f0013
+
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES" , TV PERÙ HD
+#EXTVLCOPT:network-caching=1000
+http://190.93.224.42/TV-PERU-NOTICIAS/index.m3u8
+
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES", USMP HD 
+#EXTVLCOPT:network-caching=1000
+https://live-evg1.tv360.bitel.com.pe/bitel/usmp/playlist.m3u8
+
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES",CANAL N HD
+#EXTVLCOPT:network-caching=1000
+http://190.108.91.206:9050/play/a0bd/index.m3u8
+
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES",BETHEL TV HD
+#EXTVLCOPT:network-caching=1000
+https://alfa.betheltv.tv/srt/3_abr/playlist.m3u8
+
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES",BITEL TUSAMI TV HD
+#EXTVLCOPT:network-caching=1000
+https://live-evg8.tv360.bitel.com.pe/bitel/tusamimillonario/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=11344307
+
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES",BICOLOR+ PREMIUM HD
+#EXTVLCOPT:network-caching=1000
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium_abr/bitel/bicolorpremium_720p/chunks.m3u8
+
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES",BICOLOR+ PREMIUM 1 HD
+#EXTVLCOPT:network-caching=1000
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8
+
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES",BICOLOR+ PREMIUM 2 HD
+#EXTVLCOPT:network-caching=1000
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium2_abr/playlist.m3u8
+
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES",BICOLOR+ PREMIUM 3 HD
+#EXTVLCOPT:network-caching=1000
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8
+
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES", L1 TV HD
+#EXTVLCOPT:network-caching=1000
+http://190.93.224.42/LIGA-1-MAX/index.m3u8
+
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES", L1 MAX HD
+#EXTVLCOPT:network-caching=1000	
+http://186.33.57.100:8000/play/a2lc/index.m3u8
+http://45.4.1.201:8000/play/a13e/index.m3u8
+
+#EXTINF:-1 GROUP-TITLE="NACIONALES Y LOCALES", AMC TV HD
+#EXTVLCOPT:network-caching=1000
+https://amc-amcespanol-1-us.vizio.wurl.tv/playlist.m3u8
